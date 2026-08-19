@@ -1,0 +1,47 @@
+# Secrets and local runtime
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.pem
+*.key
+
+# Virtualenvs and packaging
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.egg
+pip-log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
