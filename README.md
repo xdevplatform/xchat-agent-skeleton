@@ -1,4 +1,4 @@
-# xchat-grok-bot
+# XChat Agent Skeleton
 
 Starter [X Chat](https://docs.x.com/xchat/introduction.md) bot powered by **Grok** and **Grok Imagine**.
 
