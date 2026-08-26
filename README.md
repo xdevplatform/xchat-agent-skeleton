@@ -27,8 +27,8 @@ Reply text/image    → Chat XDK encrypt → POST /2/chat/conversations/{id}/mes
 Python 3.10+.
 
 ```bash
-git clone git@github.com:xdevplatform/xchat-bot-skeleton.git
-cd xchat-bot-skeleton
+git clone git@github.com:xdevplatform/xchat-agent-skeleton.git
+cd xchat-agent-skeleton
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e .
