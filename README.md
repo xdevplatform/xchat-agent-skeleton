@@ -39,7 +39,7 @@ Fill in `.env`:
 
 | Variable | What |
 | --- | --- |
-| `X_ACCESS_TOKEN` | OAuth 2.0 **user** token for the bot with `dm.read dm.write tweet.read users.read media.write` |
+| `X_ACCESS_TOKEN` | OAuth 2.0 **user** token for the bot with `dm.read dm.write tweet.read users.read media` |
 | `X_BEARER_TOKEN` | App-only Bearer (inbox discovery via `GET /2/activity/stream`) |
 | `CHAT_BOT_USER_ID` | Numeric user id of the bot account |
 | `CHAT_PRIVATE_KEYS_B64` | Chat XDK `export_keys` blob (recommended) |
